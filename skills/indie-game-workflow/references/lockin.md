@@ -13,6 +13,10 @@ From the **original chat folder**, run the installed [helper](../scripts/lockin.
 
 ## Pick and do the work
 
+**Find the gap yourself on every pass.** Before asking for feedback, compare the baseline to a strong example. Name the difference that matters most to the player. If the cause is unclear, the reference is stronger or the same flaw returns, use the [learning procedure](learning.md) immediately. Search GitHub for the specific missing technique, inspect the source and test one idea against the baseline. Reuse a verified check when it still applies. Record what the test taught you and where to apply it next. Keep untested ideas separate from verified lessons.
+
+**For visual work**, use the [art direction review](art-direction.md) on the starting image and on the result. Judge what the player should recognize at game size before comparing polish. When both options miss the intended action or feeling, say so, preserve what works and use the next attempt to test the cause. A visual exercise can finish with a useful disproof and a choice still open.
+
 1. Prefer the latest repeated correction or a broken approved interaction. Then consider the most frequent player action with weak feedback or the largest untested assumption. Use the saved next test if still relevant. Break ties by how cheaply a fair comparison could change the decision. Describe the chosen moment and what must survive.
 2. Follow [the taste review](taste.md) and [learning procedure](learning.md). Inspect the baseline first. Get a specific reference, test one meaningful change and check a neighboring case. Watch, play or listen yourself. If a first attempt fails, diagnose it and try a materially different approach. Keep the stronger version even if it is the original.
 3. Work locally. Use a separate study for undecided designs, unapproved production or a request limited to skill practice. Only change a live game within its existing scope. If creative approval is pending, spend the pass learning something that can be judged independently. Preserve existing work. No paid generation, external uploads, publishing or unrelated installations follow from this word.

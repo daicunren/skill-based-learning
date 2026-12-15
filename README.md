@@ -47,6 +47,7 @@ python skills/indie-game-workflow/scripts/lockin.py start --here "/path/to/game"
 - [Find a skill and prove it helps](skills/indie-game-workflow/references/learning.md)
 - [Compare launch channels, communication and costs](skills/indie-game-workflow/references/viability.md)
 - [Review actual Blender work](skills/indie-game-workflow/references/blender.md)
+- [Judge art direction at player size](skills/indie-game-workflow/references/art-direction.md) before choosing a visual direction
 - [Apply past game lessons](skills/indie-game-workflow/references/field-notes.md) on controls, animation, co-op, voice, sound and environment art
 - [Keep a project brief](skills/indie-game-workflow/references/project.md) inside the game's own folder
 - [Inspect the GitHub sources and licenses](skills/indie-game-workflow/references/sources.md)

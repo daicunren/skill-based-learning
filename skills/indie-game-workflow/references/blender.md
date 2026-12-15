@@ -2,6 +2,8 @@
 
 **The concept is an editable Blender scene.** Show the actual models, materials, lights and player view the game will use. Do not substitute a generated illustration, a painted-over screenshot or an unrelated beauty render.
 
+For a new direction, a character or a look that feels wrong, use the [art direction review](art-direction.md) at the rough shape stage and again before presenting options. A technical pass and a preference between two versions leave open whether either fits the brief.
+
 ## First pass
 
 1. Identify an existing visual reference and one specific property to study. Match the intended player camera, lens, aspect ratio and viewing distance. Agree on what must stay readable.
@@ -10,6 +12,8 @@
 4. Save each .blend, reopen it, render the same frame and inspect the actual output. Look for missing textures, floating contacts, bad silhouettes and details that disappear at game size. Share the editable file and rendered views with a short explanation of what differs.
 
 ## Keep revisions comparable
+
+For procedural curve details, check the first render for unexpected white strokes. A curve helper can accept a material argument without assigning it to the curve data. Reopen the saved scene and count visible curves intended to be shaded that have no active material. Inspect dark strokes against light surfaces and metal outlines at player size too. A populated slot alone cannot confirm the right color. This caught missing assignments in a Blender 5.3.0 Cycles still review. Exclude deliberately unshaded guides.
 
 Record which version the creator selected, which parts to preserve and the next specific change. Give each revision a new name. If a camera change is intentional, show one previous-camera comparison too. Keep the approved scene, render, settings and review note together.
 

@@ -26,6 +26,7 @@ description: "Run a one-word indie game practice session on 'lockin', resume an 
 | Ideas or a complete loop | [Explore a whole run](references/project.md#develop-a-pitch). For a short overview, keep [one action, choice and consequence](references/field-notes.md#keep-the-first-explanation-playable). |
 | Audience and platform known | [Check viability](references/viability.md) during the pitch or when costs or play conditions change. Give one channel recommendation and its trade-off. Keep hobby estimates light. |
 | Art direction | For new 3D concepts follow [the Blender review](references/blender.md). Use editable scenes, matched player-camera renders and a preserved approved version. For runtime motion, interface, shading or sound, judge the actual game output. |
+| Aesthetic judgment, character appeal or a render that feels wrong | Use the [art direction review](references/art-direction.md). Decide whether any option fits the brief before recommending a favorite. |
 | Build, fix or playtest | Complete the requested work. For a new game, start with the smallest playable run using approved assets. Check startup, input, feedback, failure, recovery and a second round. Test the intended player count where possible. Show a launch path, a short test and the limits of the evidence. |
 | Recurring skill gap | [Research, compare and retain a check](references/learning.md). When the check becomes a distinct reusable workflow, test it as a skill before relying on it. |
 
