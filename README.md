@@ -22,6 +22,10 @@ A good report shows the comparison, recommends a version, names the trade-off an
 | Audience and play context known | Recommend a launch channel, compare communication and operating costs, and check commercial break-even where relevant. |
 | Production requested | Build and verify the agreed scope. Show a launch command and evidence from play. |
 
+## Share the latest skills locally
+
+Chats using the same linked installation can [check for changes](skills/indie-game-workflow/references/lockin.md#refresh-without-a-project) independently. Run `python skills/indie-game-workflow/scripts/lockin.py refresh` for a read-only version and `refresh --since VERSION --area godot --query "moving platforms"` to find a technique. See [Blender to Godot checks](skills/indie-game-workflow/references/engine-transfer.md). The existing project handoff stays private.
+
 ## Local setup
 
 1. Link or copy the entire [indie-game-workflow](skills/indie-game-workflow) directory into your [Codex skills directory](https://developers.openai.com/codex/skills/). A link to a trusted checkout keeps local improvements visible to future sessions. Use Python 3.10 or newer for the optional handoff helper. It has no third-party dependencies.

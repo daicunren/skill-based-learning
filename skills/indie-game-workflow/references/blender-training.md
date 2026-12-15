@@ -4,6 +4,8 @@ For moving assets, read [attachment and full-camera checks](animation-checks.md)
 
 Use this when Blender is relevant. Start with the action, silhouette or expression the viewer should recognize. Pick one row and a nearby failure case. Work from an external artist's technique and a real starting frame, even without new creator feedback. Avoid spending the exercise collecting links.
 
+For export, face shapes, game hair, lighting or optimization, also try `refresh --area blender --query "short symptom"`. For rigid animation going to Godot, compare [the imported take against Blender](engine-transfer.md) before changing weights or timing.
+
 ## Find the right lesson
 
 Run the installed helper from the chat folder. Use its full path. Example arguments follow.

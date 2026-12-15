@@ -13,6 +13,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import blender_library
+import skill_refresh
 
 
 def key(path):
@@ -160,6 +161,11 @@ def main():
     routes = bind.add_mutually_exclusive_group()
     routes.add_argument("--hub", action="append", default=[])
     routes.add_argument("--keep-default", action="store_true", help="Register only inside this game")
+    updates = commands.add_parser("refresh", help="Read shared guidance without project context")
+    updates.add_argument("--since", help="Library version from this chat's last read")
+    updates.add_argument("--area", choices=skill_refresh.AREAS)
+    updates.add_argument("--query")
+    updates.add_argument("--limit", type=int, choices=range(1, 13), default=4)
     study = commands.add_parser("study", help="Search the offline Blender references")
     study.add_argument("query", nargs="?", default="")
     study.add_argument("--topic", choices=blender_library.TOPICS)
@@ -174,6 +180,8 @@ def main():
     action.add_argument("--evidence", action="append", default=[])
     action.add_argument("--topic", choices=blender_library.TOPICS)
     args = parser.parse_args()
+    if args.command == "refresh":
+        return skill_refresh.refresh(args.since, args.area, args.query, args.limit)
     if args.command == "study":
         return blender_library.search(args.query, args.topic, args.limit)
     store = home()

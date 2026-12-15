@@ -15,6 +15,12 @@ Read the latest project instructions and design note even on the first pass. Com
 - **Review, blocked or missing proof** — Protect pending creative decisions. Recover missing evidence or try a related skill independently in scratch. Show a recommendation. A session can finish with an unresolved preference. A text simulation may establish state changes, but a visual claim requires viewing actual frames and a sound claim requires listening. If the project is **closed**, leave it closed and practice outside it using a general exercise. Do not advance a closed project's handoff.
 - **No helper available** — Read the same information from local project notes. Save the next check privately. On a link-only chat without project access, explain what was actually possible. Never claim a local run from a written plan.
 
+## Refresh without a project
+
+A worker can run `python /path/to/indie-game-workflow/scripts/lockin.py refresh` anywhere. Keep the returned version in this chat. On the next relevant task use `refresh --since VERSION` with the version this chat actually read. First read returns null for changed. A mismatch means reopen SKILL.md at the printed path and the relevant guides. A match still requires checking any live project decisions separately. Another worker reading the same updates never clears your comparison.
+
+Search the [engine and art readings](sources.md#engine-and-art-readings) with `refresh --area blender --query "hair silhouette"`, `refresh --area godot --query "input events"` or `refresh --area workflow --query "shared controls"`. Use `study` for the separate specialist archive. Read the section before applying an excerpt. Keep local instructions and approvals in force. A compact handoff can give the shared version, guide path, evidence and untested case. Avoid including another project's decisions. The command never starts practice, sends a message or loads a game. A detached copy needs a deliberate update from the trusted shared checkout.
+
 ## Pick and do the work
 
 For a moving Blender asset, inspect [the motion diagnostics](animation-checks.md). Pick a check that could falsify the visual claim, sample the most likely failure window, and view the worst actual frame. For static work, keep using the relevant specialist guide.

@@ -14,7 +14,7 @@ DOCS = ("critique.md", "expert-notes.md", "sources.md")
 def snapshot():
     """Include local uncommitted improvements and files read through a linked skill."""
     paths = [SKILL / "SKILL.md", *(SKILL / "references").rglob("*.md"),
-             *(SKILL / "scripts").glob("*.py"), *(SKILL / "agents").glob("*.yaml")]
+             *(SKILL / "scripts").glob("*.py"), *(SKILL / "scripts").glob("*.gd"), *(SKILL / "agents").glob("*.yaml")]
     groups = {}
     for path in sorted(paths):
         if not path.is_file():

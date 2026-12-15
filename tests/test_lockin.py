@@ -147,6 +147,30 @@ class Handoff(unittest.TestCase):
         self.assertEqual(fresh["last"]["next"], "Try interruption")
         self.save(fresh)
 
+    def test_chat_refresh_is_independent_of_project_and_other_readers(self):
+        clone = self.base / "isolated"
+        shutil.copytree(SKILL, clone)
+        self.helper = clone / "scripts" / "lockin.py"
+        first = self.cli("refresh")
+        self.assertIsNone(first["changed"])
+        self.assertFalse(self.store.exists())
+        self.assertEqual(first["guides"]["blender"], 17)
+        self.assertEqual(first["guides"]["godot"], 12)
+        self.save(self.pin(self.one))
+        with (clone / "scripts" / "godot_markers.gd").open("a") as f:
+            f.write("\n# change\n")
+        new = self.cli("refresh", "--since", first["version"],
+                       "--area", "godot", "--query", "moving platforms")
+        self.assertTrue(new["changed"])
+        self.assertIn("/godot/physics.md", new["matches"][0]["file"])
+        self.assertFalse(self.cli("refresh", "--since", new["version"])["changed"])
+        self.assertTrue(self.cli("refresh", "--since", first["version"])["changed"])
+        self.assertNotIn(str(self.one), json.dumps(new))
+        self.assertNotIn("A was clearer", json.dumps(new))
+        self.assertEqual(self.cli("start")["last"]["status"], "review")
+        self.assertEqual(self.cli("start")["library"]["version"], new["version"])
+        self.cli("refresh", "--area", "../outside", fail=True)
+
     def test_study_is_local_read_only_and_finds_real_passages(self):
         info = self.cli("start")
         self.assertEqual(len(info["library"]["topics"]), 11)
