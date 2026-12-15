@@ -15,6 +15,8 @@ For a new direction, a character or a look that feels wrong, use the [art direct
 
 ## Keep revisions comparable
 
+For animation, inspect the full motion and the actual contact interval. The [animation checks](animation-checks.md) measure mesh separation after deformation and find the most tightly framed point, including frames between key poses.
+
 **When a display or label disappears at a grazing angle**, compare a primary view and the shallowest real viewpoint. Lock geometry, exposure and camera. Compare moving the offending light against reducing material gloss, each starting from the same baseline. Inspect text, object separation and any new hot spots. In a Blender 5.3 Cycles exercise with a physical keypad, moderate bevels clarified key edges but the reflected area light still obscured the readout. Reducing specular intensity on nonmetal surfaces left a pale glare. Moving the source around the prop at the same distance restored the numerals in both views. Do not assume one angle works for a moving camera, or alter an intentionally reflective surface before checking the light.
 
 For quick silhouette and attachment checks on individual mesh props, [render four fixed angles](shape-review.md) before spending time on final lighting. Preserve the camera and scale across revisions. Follow with a player-view check.

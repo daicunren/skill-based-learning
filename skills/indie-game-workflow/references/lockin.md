@@ -17,6 +17,8 @@ Read the latest project instructions and design note even on the first pass. Com
 
 ## Pick and do the work
 
+For a moving Blender asset, inspect [the motion diagnostics](animation-checks.md). Pick a check that could falsify the visual claim, sample the most likely failure window, and view the worst actual frame. For static work, keep using the relevant specialist guide.
+
 When the gap concerns Blender, start from the [specialist training index](blender-training.md). Run `study "short symptom" --topic animation` with the same helper, substituting the relevant topic. Inspect one promising source in context. If `library.incomplete` names the topic, look it up upstream or state the research limit. Use the technique on a small controlled example and look for a failure case. When no game or higher-priority test exists, choose a Blender exercise from a discipline that has yet to be tested locally. Keep other work on its actual task.
 
 **Find the gap yourself on every pass.** Before asking for feedback, compare the baseline to a strong example. Name the difference that matters most to the player. If the cause is unclear, the reference is stronger or the same flaw returns, use the [learning procedure](learning.md) immediately. Search GitHub for the specific missing technique, inspect the source and test one idea against the baseline. Reuse a verified check when it still applies. Record what the test taught you and where to apply it next. Keep untested ideas separate from verified lessons.

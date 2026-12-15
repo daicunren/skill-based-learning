@@ -1,5 +1,7 @@
 # Blender study bench
 
+For moving assets, read [attachment and full-camera checks](animation-checks.md). The two background helpers locate the worst frame for mesh separation and screen-edge clipping. Use them only when the action and the scene fit the check.
+
 Use this when Blender is relevant. Start with the action, silhouette or expression the viewer should recognize. Pick one row and a nearby failure case. Work from an external artist's technique and a real starting frame, even without new creator feedback. Avoid spending the exercise collecting links.
 
 ## Find the right lesson
