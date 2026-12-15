@@ -1,0 +1,4 @@
+interface:
+  display_name: "Indie Game Workflow"
+  short_description: "Plan games, review Blender art and retain lessons"
+  default_prompt: "Use $indie-game-workflow for my game pitch. Find references and brainstorm the complete run together."
