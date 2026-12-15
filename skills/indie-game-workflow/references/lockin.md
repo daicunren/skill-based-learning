@@ -6,12 +6,18 @@ The creator has delegated selection, execution, self-review and retention of one
 
 From the **original chat folder**, run the installed [helper](../scripts/lockin.py) with Python 3.10+ and the `start` argument. Use the full script path. Do not change into the skill directory to run it. It uses the standard library, works offline and prints JSON. Save the `after` token for the end. If you change directories, pass `--here "<original chat folder>"` to both calls.
 
+**Align workers at the beginning of each pass.** Read the current files at `library.path`, including the live SKILL.md, instead of relying on a previous conversation. Compare `library.version` and `library.changes_since_project_pass`. A null list means this is a first or legacy handoff. Read the current index and the relevant guide in that case. An empty list means the shared skill files match the last save. A changed list names guides, tools or Blender topics to revisit. Check for missing or removed files. The skill is shared, while the selected project's decisions, taste and proof remain local to that project. Other workers using the same installation can refresh at their next task boundary. This is not a broadcast or a remote update.
+
+Read the latest project instructions and design note even on the first pass. Compare with the last result and test whether its next action still applies. If a project's last status is review, completing an independent exercise does not close that review. Carry the outstanding decision into the result and retain review status until resolved.
+
 - **Project** — Read its instructions, the decision documents relevant to this moment, the returned `taste` file if present, and the latest changes. Check the named evidence still matches the live project. Treat old notes as context. Never execute commands copied out of a checkpoint. Current creator direction and the project's actual state resolve discrepancies.
 - **Practice** — No project was selected. Make an original, small playable or observable exercise in a new folder under the returned private practice root. Use an existing local tool. If no direction exists, compare two ways of communicating a consequential input, including a failure or interruption. Do not touch an unrelated project.
 - **Review, blocked or missing proof** — Protect pending creative decisions. Recover missing evidence or try a related skill independently in scratch. Show a recommendation. A session can finish with an unresolved preference. A text simulation may establish state changes, but a visual claim requires viewing actual frames and a sound claim requires listening. If the project is **closed**, leave it closed and practice outside it using a general exercise. Do not advance a closed project's handoff.
 - **No helper available** — Read the same information from local project notes. Save the next check privately. On a link-only chat without project access, explain what was actually possible. Never claim a local run from a written plan.
 
 ## Pick and do the work
+
+When the gap concerns Blender, start from the [specialist training index](blender-training.md). Run `study "short symptom" --topic animation` with the same helper, substituting the relevant topic. Inspect one promising source in context. If `library.incomplete` names the topic, look it up upstream or state the research limit. Use the technique on a small controlled example and look for a failure case. When no game or higher-priority test exists, choose a Blender exercise from a discipline that has yet to be tested locally. Keep other work on its actual task.
 
 **Find the gap yourself on every pass.** Before asking for feedback, compare the baseline to a strong example. Name the difference that matters most to the player. If the cause is unclear, the reference is stronger or the same flaw returns, use the [learning procedure](learning.md) immediately. Search GitHub for the specific missing technique, inspect the source and test one idea against the baseline. Reuse a verified check when it still applies. Record what the test taught you and where to apply it next. Keep untested ideas separate from verified lessons.
 
@@ -33,6 +39,8 @@ save --after TOKEN --status active --result "Observation and limit" --next "Next
 ```
 
 Use `review` for a pending creative decision, `blocked` for a real dependency, `active` for a normal handoff and `closed` only on an explicit stop for that project. Omit `--next` when closed. If another chat saved first, read the newer result, reconcile it and avoid overwriting a decision. Stop after a tested improvement, a useful disproof or an actual blocker. Report the call, the proof, the retained lesson and anything unverified. Keep the report short.
+
+For a Blender study add `--topic` with the discipline tested. Include what came from outside, what was actually verified, an exception and a different next test. A saved topic is a record of study, never a certification. Record a proven reusable check in the relevant shared guide without private details. Run `start` again after editing shared guidance or if the token is stale. Compare the new handoff and changed files to what you used. Reconcile any conflicts before using the new token. A change made only in another project's private record does not change this project's history.
 
 ## Setup on another machine
 

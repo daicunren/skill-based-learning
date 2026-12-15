@@ -12,6 +12,8 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+import blender_library
+
 
 def key(path):
     return hashlib.sha256(os.fsencode(os.path.normcase(str(path)))).hexdigest()[:20]
@@ -55,7 +57,8 @@ def pin(store, args):
         raise ValueError("Select one game folder, separate from the private store.")
     profile = store / "projects" / key(root) / "root.json"
     write(profile, str(root))
-    write(store / "active.json", {"project": str(root), "hubs": hubs})
+    if not args.keep_default:
+        write(store / "active.json", {"project": str(root), "hubs": hubs})
     return context(store, root)
 
 
@@ -100,13 +103,15 @@ def context(store, root):
     proof = last.get("evidence", [])
     missing = [name for name in proof if not evidence(base, name).is_file()]
     taste = folder / "taste.md"
-    revision = key(base) + "-" + str(len(history))
+    library = blender_library.overview(last.pop("skill_files", None))
+    revision = f"{key(base)}-{library['version']}-{len(history)}"
     return {
         "mode": "project" if root else "practice",
         "root": str(base),
         "after": revision,
         "taste": str(taste) if taste.is_file() else None,
         "record_dir": str(folder),
+        "library": library,
         "missing": missing,
         "last": last,
     }
@@ -114,7 +119,7 @@ def context(store, root):
 
 def save(info, args):
     if args.after != info["after"]:
-        raise ValueError("The workspace or latest pass changed. Read start again before saving.")
+        raise ValueError("The library, workspace or latest pass changed. Read start again before saving.")
     if args.status != "closed" and not (args.next or "").strip():
         raise ValueError("Leave a concrete next test or mark the project closed.")
     if not args.result.strip():
@@ -123,7 +128,13 @@ def save(info, args):
     for name in args.evidence:
         if not evidence(root, name).is_file():
             raise ValueError(f"Missing local evidence: {name}")
+    version, files = blender_library.snapshot()
+    if version != info["library"]["version"]:
+        raise ValueError("Library changed while saving. Run start again.")
     record = {
+        "library_version": version,
+        "skill_files": files,
+        "study_topic": args.topic,
         "root": str(root),
         "time": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "status": args.status,
@@ -146,7 +157,13 @@ def main():
     commands = parser.add_subparsers(required=True, dest="command")
     bind = commands.add_parser("pin", help="Register a game and set exact launch folders")
     bind.add_argument("project")
-    bind.add_argument("--hub", action="append", default=[])
+    routes = bind.add_mutually_exclusive_group()
+    routes.add_argument("--hub", action="append", default=[])
+    routes.add_argument("--keep-default", action="store_true", help="Register only inside this game")
+    study = commands.add_parser("study", help="Search the offline Blender references")
+    study.add_argument("query", nargs="?", default="")
+    study.add_argument("--topic", choices=blender_library.TOPICS)
+    study.add_argument("--limit", type=int, choices=range(1,13), default=5)
     commands.add_parser("start").add_argument("--here", default=".", help="Original chat folder")
     action = commands.add_parser("save")
     action.add_argument("--here", default=".", help="Original chat folder")
@@ -155,7 +172,10 @@ def main():
     action.add_argument("--result", required=True)
     action.add_argument("--next")
     action.add_argument("--evidence", action="append", default=[])
+    action.add_argument("--topic", choices=blender_library.TOPICS)
     args = parser.parse_args()
+    if args.command == "study":
+        return blender_library.search(args.query, args.topic, args.limit)
     store = home()
     if args.command == "pin":
         return pin(store, args)

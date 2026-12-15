@@ -3,6 +3,7 @@ import json
 import os
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tempfile
@@ -29,7 +30,7 @@ class Handoff(unittest.TestCase):
 
     def cli(self, *args, fail=False):
         p = subprocess.run(
-            [sys.executable, str(HELPER), *map(str, args)],
+            [sys.executable, str(getattr(self, "helper", HELPER)), *map(str, args)],
             cwd=self.hub, capture_output=True, text=True, encoding="utf-8",
             env={**os.environ, "INDIE_GAME_HOME": str(self.store), "PYTHONUTF8": "1"},
         )
@@ -110,6 +111,56 @@ class Handoff(unittest.TestCase):
         self.one.rename(self.hub / "different")
         self.cli("start", fail=True)
         self.save(info, fail=True)
+
+    def test_different_workers_share_guidance_but_not_project_feedback(self):
+        first = self.pin(self.one)
+        other = self.cli("pin", self.two, "--keep-default")
+        self.assertEqual(first["library"]["version"], other["library"]["version"])
+        self.assertEqual(Path(self.cli("start")["root"]), self.one)
+        self.save(first, "--topic", "animation")
+        current = self.cli("start", "--here", self.one / "art")
+        self.assertEqual(current["last"]["study_topic"], "animation")
+        self.assertEqual(current["last"]["status"], "review")
+        self.assertEqual(current["library"]["changes_since_project_pass"], [])
+        self.assertNotIn("skill_files", current["last"])
+        self.assertEqual(self.cli("start", "--here", self.two)["last"], {})
+        self.cli("pin", self.two, "--keep-default", "--hub", self.hub, fail=True)
+
+    def test_version_detects_new_guidance_and_missing_topic_in_standalone_copy(self):
+        clone = self.base / "fresh skill"
+        shutil.copytree(SKILL, clone)
+        self.helper = clone / "scripts" / "lockin.py"
+        first = self.pin(self.one)
+        self.save(first)
+        info = self.cli("start")
+        self.assertIsNone(first["library"]["changes_since_project_pass"])
+        with (clone / "references" / "blender.md").open("a", encoding="utf8") as f:
+            f.write("\nA new verified review check.\n")
+        (clone / "references/sources/scenario/hair/critique.md").unlink()
+        self.save(info, fail=True)
+        fresh = self.cli("start")
+        self.assertEqual(fresh["library"]["changes_since_project_pass"],
+                         ["blender/hair", "references/blender.md"])
+        self.assertEqual(fresh["library"]["incomplete"], ["hair"])
+        self.assertNotIn("hair", fresh["library"]["topics"])
+        self.assertEqual(fresh["last"]["status"], "review")
+        self.assertEqual(fresh["last"]["next"], "Try interruption")
+        self.save(fresh)
+
+    def test_study_is_local_read_only_and_finds_real_passages(self):
+        info = self.cli("start")
+        self.assertEqual(len(info["library"]["topics"]), 11)
+        self.assertFalse(info["library"]["incomplete"])
+        found = self.cli("study", "bevel width", "--topic", "hard-surface", "--limit", "2")
+        self.assertEqual(len(found["matches"]), 2)
+        for hit in found["matches"]:
+            self.assertEqual(hit["topic"], "hard-surface")
+            source = (SKILL / hit["file"]).read_text(encoding="utf8").splitlines()
+            self.assertIn(hit["excerpt"], " ".join(source[hit["line"]-1].split()))
+        self.assertEqual(self.cli("study", "abcfqnohit")["matches"], [])
+        self.cli("study", "--topic", "../outside", fail=True)
+        self.cli("study", fail=True)
+        self.assertFalse(self.store.exists())
 
 
 class Package(unittest.TestCase):

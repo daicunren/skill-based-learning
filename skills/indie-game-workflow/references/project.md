@@ -27,6 +27,8 @@ Capture the first playable scope, engine and version, launch command, test steps
 
 ## Develop a pitch
 
+Preserve the reason behind a scope cut. Ruling out a large online service still leaves room for a single-player action game. For repeatable co-op, try describing a second round with the same room, props and dialogue. What can a friend physically or strategically change for someone else? If the only new action is selecting a different scripted reply, budget for authored scenarios and question the replay value. A finite narrative can be a good fit when the goal is a story.
+
 Choose genre and visual style afresh. For a batch of concepts, use one sentence per match format. Keep the original numbers during review. Separate keeps, cuts and undecided ideas. Rank by the fun of the repeated action and the effort needed to test it. A visual gag earns a place in the core loop when it changes a repeated decision.
 
 Offer two or three different ways to play one memorable moment. Recommend one. Describe the first input, pressure, obvious exploit, failure, recovery, end and reason to try again. For co-op, show why players need each other and what each does during the quiet stretch. For online games, walk through one urgent decision with the microphone off. Compare who receives each signal, abuse controls and peak cost.

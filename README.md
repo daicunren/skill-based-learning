@@ -40,6 +40,12 @@ python skills/indie-game-workflow/scripts/lockin.py start --here "/path/to/game"
 
 **Reading this as an agent?** Open [SKILL.md](skills/indie-game-workflow/SKILL.md) first, or [read the raw instructions](https://raw.githubusercontent.com/daicunren/skill-based-learning/main/skills/indie-game-workflow/SKILL.md). A link-only chat can follow the workflow. It cannot recover another machine's private handoff.
 
+## Working across chats
+
+Point local workers at one trusted checkout. Each `start` reports the installed skill version, changed guidance since the previous project pass and that project's private handoff. The version includes uncommitted skill edits. A stale worker must reread the relevant changes before saving. To register another game without switching the launch default, use `pin "/path/to/another-game" --keep-default`. A different machine needs its own updated checkout. No command silently contacts or redirects running chats.
+
+For Blender, [choose one of eleven specialties](skills/indie-game-workflow/references/blender-training.md). For example, run `python skills/indie-game-workflow/scripts/lockin.py study "contact sliding" --topic animation`. This finds passages in a pinned, offline reference library. Artist guidance remains distinct from locally tested results.
+
 ## Field guides
 
 - [Run one practice session and save the next test](skills/indie-game-workflow/references/lockin.md)
