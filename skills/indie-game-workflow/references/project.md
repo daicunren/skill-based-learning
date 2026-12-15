@@ -9,6 +9,9 @@ Keep this in the game repository. Reuse existing docs if they already serve the 
 - Confirmed scope, excluded work and ideas still in play
 - Closest game, art reference, motion or sound references as needed
 - For each reference, identify one detail to study and one thing to leave behind
+- [Launch research](viability.md) with date, audience, region, channel choice, alternative, publishing constraints and unresolved checks
+- Competitive stakes, room size, peak load, how players coordinate without typing, who hears or sees messages and the fallback when communication fails
+- For commercial games, dated rate sources, estimated monthly costs, net receipts, downside, break-even and the next measurement. Keep actual business numbers private.
 
 ## Play one round on paper
 
@@ -21,3 +24,11 @@ Record the editable scene, render, frame, camera, color transform, lighting, mat
 ## Production and handoff
 
 Capture the first playable scope, engine and version, launch command, test steps, observed results and known gaps. End each session with the next useful action. Keep a short review log with the symptom, fix and new check. Share reusable lessons without private project details.
+
+## Develop a pitch
+
+Choose genre and visual style afresh. For a batch of concepts, use one sentence per match format. Keep the original numbers during review. Separate keeps, cuts and undecided ideas. Rank by the fun of the repeated action and the effort needed to test it. A visual gag earns a place in the core loop when it changes a repeated decision.
+
+Offer two or three different ways to play one memorable moment. Recommend one. Describe the first input, pressure, obvious exploit, failure, recovery, end and reason to try again. For co-op, show why players need each other and what each does during the quiet stretch. For online games, walk through one urgent decision with the microphone off. Compare who receives each signal, abuse controls and peak cost.
+
+Keep optional systems separate. Identify the riskiest technical assumption and the smallest test of voluntary replay. Distinguish predictions from playtest evidence. Agree on a compact walkthrough together, then review the real look before scaling production.

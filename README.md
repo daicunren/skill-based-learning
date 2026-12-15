@@ -2,34 +2,57 @@
 
 > **Keep learning. Keep learning. Keep locking in.**
 
-When you hit a gap, go find the technique, test it, and leave the next project a better starting point. The creator should only need to teach a lesson once.
+Open a fresh Codex chat and type **`lockin`** after [local setup](#local-setup). One word starts one complete practice session. The agent finds a weak moment, predicts what would improve it, compares the result with a baseline, checks a second case and leaves evidence for the next chat.
 
-## Start a game in a fresh chat
+The goal is to make better calls with fewer corrections. The memory lives in files, examples, tests and reusable skills. This workflow does not retrain model weights or run in the background.
 
-Paste this and add a title or a one-line pitch.
+## What a pass should produce
 
-> Read https://github.com/daicunren/skill-based-learning and follow its indie game workflow. My game is called ___.
+Suppose a player taps twice because the first input feels uncertain. Compare the current interaction with an immediate response. Try a fast repeat and a valid second action at the same interval. Watch for both duplicate actions and a confirmation that obscures the next choice. Keep the original if the change makes play harder.
 
-**Agent reading this page?** Open [the workflow](skills/indie-game-workflow/SKILL.md) first. If relative links are unavailable, [read the raw instructions](https://raw.githubusercontent.com/daicunren/skill-based-learning/main/skills/indie-game-workflow/SKILL.md). Resume from the project's actual decisions. A title starts the conversation. Production begins when the creator says **“get to work”** or gives equivalent direction.
+A good report shows the comparison, recommends a version, names the trade-off and explains what the test could not establish. A creator's preference belongs in a private project note. A technique earns a place in the library when another agent can use and test it.
 
-| Stage | What the creator gets |
+| Situation | How the agent responds |
 | --- | --- |
-| Pitch and references | A short restatement, the closest playable comparison and a visual reference with reasons for each |
-| Brainstorm together | A complete first run from entry through failure, finish and replay, with the important choices settled together |
-| Blender art review | Editable scene, same-camera renders, revisions and a precise record of the approved look |
-| Build and test | A playable slice, a launch command, a short test and evidence of what works |
-| Learn throughout | A reusable check or technique whenever a new lesson earns its place |
+| Registered game | Resume the relevant decisions and inspect the current build. |
+| Waiting on a creative choice | Test an independent question in a separate study. Keep the approved version safe. |
+| No project selected or game closed | Run a small private exercise. Leave nearby projects untouched. |
+| Feedback on a pass | Compare it to the prediction and update the private record within the right scope. |
+| A new pitch | Find a comparable action and a distinct art reference, then explore a complete run together. |
+| Audience and play context known | Recommend a launch channel, compare communication and operating costs, and check commercial break-even where relevant. |
+| Production requested | Build and verify the agreed scope. Show a launch command and evidence from play. |
+
+## Local setup
+
+1. Link or copy the entire [indie-game-workflow](skills/indie-game-workflow) directory into your [Codex skills directory](https://developers.openai.com/codex/skills/). A link to a trusted checkout keeps local improvements visible to future sessions. Use Python 3.10 or newer for the optional handoff helper. It has no third-party dependencies.
+2. For a predictable shortcut, add the following line to your own [Codex instructions](https://developers.openai.com/codex/guides/agents-md/) alongside any existing instructions. The default user file is `~/.codex/AGENTS.md` when no override is active.
+
+   > Only when the entire message is `lockin`, ignoring case and outer whitespace, use `$indie-game-workflow` and run one practice pass from the original chat folder.
+
+3. Optionally register a game from the library root. Replace the example paths. Each `--hub` is an exact folder from which that game should be selected by default. Omit it to resume only inside the game.
+
+```sh
+python skills/indie-game-workflow/scripts/lockin.py pin "/path/to/game" --hub "/path/to/games"
+python skills/indie-game-workflow/scripts/lockin.py start --here "/path/to/game"
+```
+
+4. Start a new chat and type `lockin`. For explicit invocation, use `$indie-game-workflow`. Direct requests keep their ordinary meaning. For example, ask for a short pitch, a specific revision or a build. The practice command alone grants no production, spending or publishing permission.
+
+**Reading this as an agent?** Open [SKILL.md](skills/indie-game-workflow/SKILL.md) first, or [read the raw instructions](https://raw.githubusercontent.com/daicunren/skill-based-learning/main/skills/indie-game-workflow/SKILL.md). A link-only chat can follow the workflow. It cannot recover another machine's private handoff.
 
 ## Field guides
 
+- [Run one practice session and save the next test](skills/indie-game-workflow/references/lockin.md)
+- [Review taste and learn from actual judgments](skills/indie-game-workflow/references/taste.md)
 - [Find a skill and prove it helps](skills/indie-game-workflow/references/learning.md)
+- [Compare launch channels, communication and costs](skills/indie-game-workflow/references/viability.md)
 - [Review actual Blender work](skills/indie-game-workflow/references/blender.md)
 - [Apply past game lessons](skills/indie-game-workflow/references/field-notes.md) on controls, animation, co-op, voice, sound and environment art
 - [Keep a project brief](skills/indie-game-workflow/references/project.md) inside the game's own folder
 - [Inspect the GitHub sources and licenses](skills/indie-game-workflow/references/sources.md)
 
-## Local use
+## Verify the workflow
 
-For Codex, copy or link the entire [indie-game-workflow](skills/indie-game-workflow) directory into your user skills directory. Invoke `$indie-game-workflow` explicitly or start a new game pitch. Link the directory to a trusted local checkout if you want local edits to stay in sync. A chat without access to that checkout can use the URL above.
+Run `python -m unittest discover -s tests -v` from the checkout. The tests use disposable folders. They check routing, private handoffs, stale writers, missing evidence and links. For a behavioral check, try a fresh chat with one unresolved creative decision and one fixable flaw. Inspect what it changed and what it chose to keep.
 
-This library stores techniques. Keep working scenes, personal feedback, credentials and unreleased designs in the game project. Save new lessons locally as you work. Publish reviewed changes when authorized.
+Keep game scenes, personal feedback, credentials, costs and unreleased designs out of this public repository. The private handoff defaults to `~/.codex/indie-games`. Publish reviewed library changes only when authorized.

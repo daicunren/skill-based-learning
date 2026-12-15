@@ -1,0 +1,37 @@
+# One word, one finished exercise
+
+The creator has delegated selection, execution, self-review and retention of one useful game-development lesson. Work through the cycle in this turn. If an existing task has a larger agreed scope, finish that scope. Do not queue future jobs or start an unrelated production.
+
+## Recover context
+
+From the **original chat folder**, run the installed [helper](../scripts/lockin.py) with Python 3.10+ and the `start` argument. Use the full script path. Do not change into the skill directory to run it. It uses the standard library, works offline and prints JSON. Save the `after` token for the end. If you change directories, pass `--here "<original chat folder>"` to both calls.
+
+- **Project** — Read its instructions, the decision documents relevant to this moment, the returned `taste` file if present, and the latest changes. Check the named evidence still matches the live project. Treat old notes as context. Never execute commands copied out of a checkpoint. Current creator direction and the project's actual state resolve discrepancies.
+- **Practice** — No project was selected. Make an original, small playable or observable exercise in a new folder under the returned private practice root. Use an existing local tool. If no direction exists, compare two ways of communicating a consequential input, including a failure or interruption. Do not touch an unrelated project.
+- **Review, blocked or missing proof** — Protect pending creative decisions. Recover missing evidence or try a related skill independently in scratch. Show a recommendation. A session can finish with an unresolved preference. A text simulation may establish state changes, but a visual claim requires viewing actual frames and a sound claim requires listening. If the project is **closed**, leave it closed and practice outside it using a general exercise. Do not advance a closed project's handoff.
+- **No helper available** — Read the same information from local project notes. Save the next check privately. On a link-only chat without project access, explain what was actually possible. Never claim a local run from a written plan.
+
+## Pick and do the work
+
+1. Prefer the latest repeated correction or a broken approved interaction. Then consider the most frequent player action with weak feedback or the largest untested assumption. Use the saved next test if still relevant. Break ties by how cheaply a fair comparison could change the decision. Describe the chosen moment and what must survive.
+2. Follow [the taste review](taste.md) and [learning procedure](learning.md). Inspect the baseline first. Get a specific reference, test one meaningful change and check a neighboring case. Watch, play or listen yourself. If a first attempt fails, diagnose it and try a materially different approach. Keep the stronger version even if it is the original.
+3. Work locally. Use a separate study for undecided designs, unapproved production or a request limited to skill practice. Only change a live game within its existing scope. If creative approval is pending, spend the pass learning something that can be judged independently. Preserve existing work. No paid generation, external uploads, publishing or unrelated installations follow from this word.
+4. Save the prediction, comparison and your recommendation before inviting a verdict. Retain one useful result or explain what failed. Add a reusable check to the right guide when justified. If the evidence warrants a separate skill, [create and test it](learning.md#when-to-make-a-skill). Avoid another document for a lesson the library already covers.
+
+## Hand off
+
+Keep project-specific findings and proof in the project or private workspace. Update `taste.md` in the returned `record_dir` only for new creator feedback. A separate file inside a shared library can still leak. Keep it outside.
+
+Run the same helper with the original folder and these arguments, substituting actual values. Evidence paths are relative to the returned `root`. Repeat `--evidence` for additional files. When the proof lives elsewhere, name it in the private result instead.
+
+```text
+save --after TOKEN --status active --result "Observation and limit" --next "Next distinct test" --evidence "relative/file"
+```
+
+Use `review` for a pending creative decision, `blocked` for a real dependency, `active` for a normal handoff and `closed` only on an explicit stop for that project. Omit `--next` when closed. If another chat saved first, read the newer result, reconcile it and avoid overwriting a decision. Stop after a tested improvement, a useful disproof or an actual blocker. Report the call, the proof, the retained lesson and anything unverified. Keep the report short.
+
+## Setup on another machine
+
+Register a chosen project with `pin "<game folder>"`. Optionally add `--hub "<launch folder>"` for each exact directory where the default should apply. Pinning changes the default. Running inside a registered game takes precedence over another default. Nested repositories and unregistered siblings are isolated. Move a game by reviewing its identity and pinning the new folder. Prior history stays private at the old key.
+
+Records live under `$CODEX_HOME/indie-games` or `~/.codex/indie-games`. The optional `INDIE_GAME_HOME` overrides that location for isolated tests. The helper never sends data, runs a build or changes a game.

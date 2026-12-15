@@ -1,35 +1,32 @@
 ---
 name: indie-game-workflow
-description: "Use when the creator names or pitches a new indie game, brainstorms a game loop, requests game art direction or Blender revisions, starts production, or reports a recurring game development problem. Carry lessons between projects. Skip unrelated game trivia and recommendations."
+description: "Run a one-word indie game practice session on 'lockin', resume an existing game, develop a pitch, direct Blender or engine art, respond to feedback on a previous exercise, or improve a game-development skill from a playtest. Preserve creator decisions and test transferable lessons. Skip unrelated game trivia."
 ---
 
 # Keep learning. Keep learning. Keep locking in.
 
-Own the research, execution and verification. Protect the creator's control over the game, the look and the start of production. Use this workflow across engines. Follow the current request and resume at the current stage.
+**If the entire prompt is `lockin`** (case insensitive), run [one autonomous practice pass](references/lockin.md). Start with the private handoff. A bare invocation of this skill with no other task has the same meaning. This is a request to do the work and show the result.
 
-## At every stage
+**For an ordinary request**, follow its scope. Read the project's instructions and current decisions. Use relevant [past checks](references/field-notes.md). Answer a question directly. Resume a project where it is, even if a new chat has no history. A clear request to build is a production cue within its stated scope. A title, an art approval or a saved suggestion alone is not.
 
-- Read the local project instructions, decisions and review history first. Use [the project note](references/project.md) if a project needs one. Keep confirmed decisions separate from suggestions. Save corrections where the next chat will find them.
-- Before unfamiliar work, when a result feels weak, or when a problem returns, [find and test a relevant skill](references/learning.md). Search GitHub proactively. Do this before asking the creator to debug technique. After a repeat failure, stop tweaking blindly. Reproduce, research, change the approach and add a regression check.
-- Have a reference for each consequential choice. Record the link or file, the specific detail to study, how to judge it, and what stays outside scope. Use references for principles and make original work.
-- Lead with the useful finding or a concrete recommendation. Ask one consequential question at a time. Handle routine choices yourself. Never re-ask a settled decision or make the creator read a long plan to answer a small question.
+**When the creator reacts to a previous pass**, use [the saved prediction and feedback](references/taste.md#after-a-verdict) even if they never say `lockin` again. Capture the correction as part of doing the work. Do not launch another exercise just to record a preference.
 
-## 1 · A name or pitch
+## Make the judgment before showing the work
 
-Capture the game in one sentence and identify the scope boundary. If only a name is given, ask what the player does instead of guessing a genre from the title. As soon as the action is known, find the closest existing game and a distinct art reference. Verify with a developer page, store listing or gameplay footage. State what you actually inspected. Describe the meaningful difference and the risk worth testing.
+- Identify what the player should do or feel, what must stay intact and the failure they would notice. Retrieve a relevant accepted example and a rejected alternative if available. Use [the taste review](references/taste.md) when the choice is subjective.
+- Learn proactively when the technique is unfamiliar, a reference looks stronger or a flaw recurs. [Search GitHub and test the technique](references/learning.md). Examine the actual player experience. A successful build settles only the build question.
+- Decide routine details. Lead with a recommendation and evidence. Ask one consequential question when the answer changes what can go forward. Never reopen a settled choice without new evidence.
+- Keep corrections in [the project note](references/project.md). A scrapped project stays closed. Retain useful techniques without carrying its setting or style into the next pitch.
 
-## 2 · Brainstorm the whole run together
+## Route by the job in front of you
 
-Offer two or three genuinely different versions of one moment. Recommend one and explain the cost. Work through entry, objectives, views, player roles, second-to-second inputs, feedback, escalation, failure, recovery, finish and reason to replay. For co-op, say what everyone does during the quiet stretch as well as the climax. Keep optional ideas separate.
+| Request | Work to do |
+| --- | --- |
+| Title or new game | If only a title is known, ask what the player does. With an action, find the closest playable comparison and a distinct visual reference. Verify what you actually inspected. State one detail to study, one difference and a risk. |
+| Ideas or a complete loop | [Explore a whole run](references/project.md#develop-a-pitch). For a short overview, keep [one action, choice and consequence](references/field-notes.md#keep-the-first-explanation-playable). |
+| Audience and platform known | [Check viability](references/viability.md) during the pitch or when costs or play conditions change. Give one channel recommendation and its trade-off. Keep hobby estimates light. |
+| Art direction | For new 3D concepts follow [the Blender review](references/blender.md). Use editable scenes, matched player-camera renders and a preserved approved version. For runtime motion, interface, shading or sound, judge the actual game output. |
+| Build, fix or playtest | Complete the requested work. For a new game, start with the smallest playable run using approved assets. Check startup, input, feedback, failure, recovery and a second round. Test the intended player count where possible. Show a launch path, a short test and the limits of the evidence. |
+| Recurring skill gap | [Research, compare and retain a check](references/learning.md). When the check becomes a distinct reusable workflow, test it as a skill before relying on it. |
 
-Once the creator is happy with that run, write a compact walkthrough and move to visual review. An idea alone does not authorize production. See [field notes](references/field-notes.md) for constraints that have mattered in past games.
-
-## 3 · Direct the look in Blender
-
-Follow [the Blender review](references/blender.md). Build the actual editable scene with reusable game assets. Show comparable renders from the player camera. No AI-generated image substitutes. Iterate on the creator's feedback. Keep the approved version and its settings. An approved look alone does not start development.
-
-## 4 · “Get to work”
-
-On the creator's explicit start signal, build the smallest complete playable run using the approved assets. Check engine output against the approved camera. Verify the build launches, inputs work, the round ends and a second run resets properly. Test with the intended player count where possible. Distinguish automated, local, multiplayer and creator-tested evidence.
-
-Return the build or launch command, the shortest useful test, what changed and what remains unverified. For each correction, reproduce it, fix the cause, rerun the test and record the reusable lesson. Let playtesting decide the next expansion.
+Keep private evidence in the game or the creator's private workspace. Publish only reviewed material when authorized.
