@@ -21,3 +21,12 @@
 ## Learn communication too
 
 If the creator corrects the scope, update the working brief and remove stale assumptions from active plans. If they ask why, explain the trade-off before changing direction. If several rounds describe the same visual problem, show matched views with one changed variable. A screenshot, two-second clip or one observed behavior is often faster than another design questionnaire.
+
+## Review physical actions in an interface
+
+- **Trigger** — A player says a working interface feels inert. Identify the action the player imagines performing.
+- **Symptom** — A button changes color, but the character or object skips straight to the result.
+- **Cause** — Step from the last hover frame through press and release. Look for a disappearing preview, a second origin or a moving hit area.
+- **Technique** — Keep input bounds fixed. Carry one contact point from hover to commitment. Lock the target on acceptance and allow a visible recovery. Give rejection its own response. Let quick repeats interrupt the pose.
+- **Check** — Compare matched frames. Reverse direction just before a click, then move after it, pause during contact, try an invalid target, and check the far edges with both hands. Verify that previous choices remain readable through the action. Tested in Godot 4.8 on Windows with mouse and keyboard. Touch and controller use still need separate tests.
+- **Sources** — [Game UI/UX](https://github.com/parodyband/game-ui-ux/blob/f36ba36201ff210b365e4e8e8b0f184dae76f551/skills/game-ui-ux/SKILL.md), [Godot UI](https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-ui/SKILL.md), [Godot Game Feel](https://github.com/EL4CTEO/godot-skills/blob/8da5d1602949421bc4d01958a8382d0a3801976a/skills/godot-game-feel/SKILL.md). These MIT references informed the checks. Keep project captures and automated input tests in the originating game repository.
