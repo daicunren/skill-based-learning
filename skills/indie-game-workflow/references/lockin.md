@@ -1,6 +1,16 @@
-# One word, one finished exercise
+# One phrase, one finished exercise
 
 The creator has delegated selection, execution, self-review and retention of one useful game-development lesson. Work through the cycle in this turn. If an existing task has a larger agreed scope, finish that scope. Do not queue future jobs or start an unrelated production.
+
+## Check GitHub
+
+For the exact phrase `lock in banana`, run the installed [helper](../scripts/lockin.py) with `github` before the private handoff. From the original chat folder, use the full script path. This checks the [shared repository](https://github.com/daicunren/skill-based-learning) with Git and returns the main commit. It leaves local files alone.
+
+- **current** means the installed checkout matches the published commit and the skill has no pending Git changes. Read the linked local files.
+- **modified**, **different** or **standalone** means the local material may differ. Compare the returned GitHub guide and relevant references with the local versions. A different commit may be ahead locally. Preserve local improvements and follow the project's current decisions. Use reviewed guidance only. Never blindly pull, reset or execute remote code.
+- **unavailable** means Git or GitHub could not confirm the revision. Try the repository link if online. Continue with local guidance if needed and state the verification limit.
+
+The shortcut checks for updates and then runs one pass. A request only to check for updates stops after the comparison. Neither path sends a message to other chats.
 
 ## Recover context
 
@@ -33,7 +43,7 @@ When the gap concerns Blender, start from the [specialist training index](blende
 
 1. Prefer the latest repeated correction or a broken approved interaction. Then consider the most frequent player action with weak feedback or the largest untested assumption. Use the saved next test if still relevant. Break ties by how cheaply a fair comparison could change the decision. Describe the chosen moment and what must survive.
 2. Follow [the taste review](taste.md) and [learning procedure](learning.md). Inspect the baseline first. Get a specific reference, test one meaningful change and check a neighboring case. Watch, play or listen yourself. If a first attempt fails, diagnose it and try a materially different approach. Keep the stronger version even if it is the original.
-3. Work locally. Use a separate study for undecided designs, unapproved production or a request limited to skill practice. Only change a live game within its existing scope. If creative approval is pending, spend the pass learning something that can be judged independently. Preserve existing work. No paid generation, external uploads, publishing or unrelated installations follow from this word.
+3. Work locally. Use a separate study for undecided designs, unapproved production or a request limited to skill practice. Only change a live game within its existing scope. If creative approval is pending, spend the pass learning something that can be judged independently. Preserve existing work. No paid generation, external uploads, publishing or unrelated installations follow from this phrase.
 4. Save the prediction, comparison and your recommendation before inviting a verdict. Retain one useful result or explain what failed. Add a reusable check to the right guide when justified. If the evidence warrants a separate skill, [create and test it](learning.md#when-to-make-a-skill). Avoid another document for a lesson the library already covers.
 
 ## Hand off
@@ -54,4 +64,4 @@ For a Blender study add `--topic` with the discipline tested. Include what came 
 
 Register a chosen project with `pin "<game folder>"`. Optionally add `--hub "<launch folder>"` for each exact directory where the default should apply. Pinning changes the default. Running inside a registered game takes precedence over another default. Nested repositories and unregistered siblings are isolated. Move a game by reviewing its identity and pinning the new folder. Prior history stays private at the old key.
 
-Records live under `$CODEX_HOME/indie-games` or `~/.codex/indie-games`. The optional `INDIE_GAME_HOME` overrides that location for isolated tests. The helper never sends data, runs a build or changes a game.
+Records live under `$CODEX_HOME/indie-games` or `~/.codex/indie-games`. The optional `INDIE_GAME_HOME` overrides that location for isolated tests. Only the explicit `github` lookup contacts the public repository. It never sends game notes, runs a build or changes a game.

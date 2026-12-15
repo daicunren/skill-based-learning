@@ -2,7 +2,7 @@
 
 > **Keep learning. Keep learning. Keep locking in.**
 
-Open a fresh Codex chat and type **`lockin`** after [local setup](#local-setup). One word starts one complete practice session. The agent finds a weak moment, predicts what would improve it, compares the result with a baseline, checks a second case and leaves evidence for the next chat.
+Open a fresh Codex chat and type **`lock in banana`** after [local setup](#local-setup). This checks [GitHub main](skills/indie-game-workflow/references/lockin.md#check-github) and starts one complete practice session. The agent finds a weak moment, predicts what would improve it, compares the result with a baseline, checks a second case and leaves evidence for the next chat.
 
 The goal is to make better calls with fewer corrections. The memory lives in files, examples, tests and reusable skills. This workflow does not retrain model weights or run in the background.
 
@@ -31,7 +31,7 @@ Chats using the same linked installation can [check for changes](skills/indie-ga
 1. Link or copy the entire [indie-game-workflow](skills/indie-game-workflow) directory into your [Codex skills directory](https://developers.openai.com/codex/skills/). A link to a trusted checkout keeps local improvements visible to future sessions. Use Python 3.10 or newer for the optional handoff helper. It has no third-party dependencies.
 2. For a predictable shortcut, add the following line to your own [Codex instructions](https://developers.openai.com/codex/guides/agents-md/) alongside any existing instructions. The default user file is `~/.codex/AGENTS.md` when no override is active.
 
-   > Only when the entire message is `lockin`, ignoring case and outer whitespace, use `$indie-game-workflow` and run one practice pass from the original chat folder.
+   > Only when the entire message is `lock in banana`, ignoring case and outer whitespace, use `$indie-game-workflow` to check GitHub and then run one practice pass from the original chat folder.
 
 3. Optionally register a game from the library root. Replace the example paths. Each `--hub` is an exact folder from which that game should be selected by default. Omit it to resume only inside the game.
 
@@ -40,7 +40,7 @@ python skills/indie-game-workflow/scripts/lockin.py pin "/path/to/game" --hub "/
 python skills/indie-game-workflow/scripts/lockin.py start --here "/path/to/game"
 ```
 
-4. Start a new chat and type `lockin`. For explicit invocation, use `$indie-game-workflow`. Direct requests keep their ordinary meaning. For example, ask for a short pitch, a specific revision or a build. The practice command alone grants no production, spending or publishing permission.
+4. Start a new chat and type `lock in banana`. To check GitHub alone, run `python skills/indie-game-workflow/scripts/lockin.py github`. A push doesn't notify running chats. Linked installations see changes when they reload the files. Direct requests keep their ordinary meaning. For example, ask for a short pitch, a specific revision or a build. The practice command alone grants no production, spending or publishing permission.
 
 **Reading this as an agent?** Open [SKILL.md](skills/indie-game-workflow/SKILL.md) first, or [read the raw instructions](https://raw.githubusercontent.com/daicunren/skill-based-learning/main/skills/indie-game-workflow/SKILL.md). A link-only chat can follow the workflow. It cannot recover another machine's private handoff.
 

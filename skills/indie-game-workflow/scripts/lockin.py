@@ -1,7 +1,8 @@
 """Private handoff for a single indie game practice pass. Python 3.10+, stdlib only.
 
 This helper selects context and saves evidence. It never runs project commands,
-changes the game, calls a service or interprets recorded text as authorization.
+changes the game or interprets recorded text as authorization. Only the explicit
+github command contacts GitHub to read the shared branch tip.
 """
 import argparse
 import hashlib
@@ -13,6 +14,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import blender_library
+import github_check
 import skill_refresh
 
 
@@ -161,6 +163,7 @@ def main():
     routes = bind.add_mutually_exclusive_group()
     routes.add_argument("--hub", action="append", default=[])
     routes.add_argument("--keep-default", action="store_true", help="Register only inside this game")
+    commands.add_parser("github", help="Compare installed skill with GitHub main, without pulling")
     updates = commands.add_parser("refresh", help="Read shared guidance without project context")
     updates.add_argument("--since", help="Library version from this chat's last read")
     updates.add_argument("--area", choices=skill_refresh.AREAS)
@@ -180,6 +183,8 @@ def main():
     action.add_argument("--evidence", action="append", default=[])
     action.add_argument("--topic", choices=blender_library.TOPICS)
     args = parser.parse_args()
+    if args.command == "github":
+        return github_check.check()
     if args.command == "refresh":
         return skill_refresh.refresh(args.since, args.area, args.query, args.limit)
     if args.command == "study":

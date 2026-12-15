@@ -1,15 +1,15 @@
 ---
 name: indie-game-workflow
-description: "Run a one-word indie game practice session on 'lockin', resume an existing game, develop a pitch, direct Blender or engine art, respond to feedback on a previous exercise, or improve a game-development skill from a playtest. Preserve creator decisions and test transferable lessons. Skip unrelated game trivia."
+description: "Check GitHub and run one indie game practice session on the exact phrase 'lock in banana', resume an existing game, develop a pitch, direct Blender or engine art, respond to feedback on a previous exercise, or improve a game-development skill from a playtest. Preserve creator decisions and test transferable lessons. Skip unrelated game trivia."
 ---
 
 # Keep learning. Keep learning. Keep locking in.
 
-**If the entire prompt is `lockin`** (case insensitive), run [one autonomous practice pass](references/lockin.md). Start with the private handoff. A bare invocation of this skill with no other task has the same meaning. This is a request to do the work and show the result.
+**Only when the entire message is `lock in banana`** (ignore case and outer whitespace), [check GitHub](references/lockin.md#check-github), then run [one autonomous practice pass](references/lockin.md). Keep the original launch directory. A mention within a longer message, the retired shortcut, or a request to refresh skills alone does not start practice.
 
 **For an ordinary request**, follow its scope. Read the project's instructions and current decisions. Use relevant [past checks](references/field-notes.md). Answer a question directly. Resume a project where it is, even if a new chat has no history. A clear request to build is a production cue within its stated scope. A title, an art approval or a saved suggestion alone is not.
 
-**When the creator reacts to a previous pass**, use [the saved prediction and feedback](references/taste.md#after-a-verdict) even if they never say `lockin` again. Capture the correction as part of doing the work. Do not launch another exercise just to record a preference.
+**When the creator reacts to a previous pass**, use [the saved prediction and feedback](references/taste.md#after-a-verdict) even if they never say `lock in banana` again. Capture the correction as part of doing the work. Do not launch another exercise just to record a preference.
 
 ## Make the judgment before showing the work
 
