@@ -35,4 +35,4 @@ It reads a saved file and refuses a missing camera or an existing output. The ha
 
 ## After the production signal
 
-Import the approved assets into the chosen engine. Match camera projection, framing, scale and color management. Compare the same view and contact frames in Blender and in the running game. Identify any shader substitutions and restore the approved look before producing variations. An engine screenshot provides the evidence of runtime appearance.
+Check the [preproduction evidence](art-production.md) first. Import the approved assets into the chosen engine. Match camera projection, framing, scale and color management. Compare the same view and contact frames in Blender and in the running game. Identify any shader substitutions and restore the approved look before producing variations. An engine screenshot provides the evidence of runtime appearance.

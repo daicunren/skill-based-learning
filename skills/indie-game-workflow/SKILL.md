@@ -9,6 +9,8 @@ description: "Check GitHub and run one indie game practice session on the exact 
 
 **For an ordinary request**, follow its scope. Read the project's instructions and current decisions. Use relevant [past checks](references/field-notes.md). Answer a question directly. Resume a project where it is, even if a new chat has no history. A clear request to build is a production cue within its stated scope. A title, an art approval or a saved suggestion alone is not.
 
+**Before starting a new game or adopting an unproven visual approach**, [prove art quality first, then efficiency](references/art-production.md). Research and practice in a separate study until the result holds up at player size. Then research the costly step, make a different example and revise it. Verify quality again and measure the work. Start production only when both checks pass and the work is authorized. Reuse valid evidence on resume. Keep questions, pitches and routine fixes within their requested scope.
+
 **When the creator reacts to a previous pass**, use [the saved prediction and feedback](references/taste.md#after-a-verdict) even if they never say `lock in banana` again. Capture the correction as part of doing the work. Do not launch another exercise just to record a preference.
 
 ## Make the judgment before showing the work
@@ -32,7 +34,7 @@ description: "Check GitHub and run one indie game practice session on the exact 
 | Audience and platform known | [Check viability](references/viability.md) during the pitch or when costs or play conditions change. Give one channel recommendation and its trade-off. Keep hobby estimates light. |
 | Art direction | For new 3D concepts follow [the Blender review](references/blender.md). Use editable scenes, matched player-camera renders and a preserved approved version. For runtime motion, interface, shading or sound, judge the actual game output. |
 | Aesthetic judgment, character appeal or a render that feels wrong | Use the [art direction review](references/art-direction.md). Decide whether any option fits the brief before recommending a favorite. |
-| Build, fix or playtest | Complete the requested work. For a new game, start with the smallest playable run using approved assets. Check startup, input, feedback, failure, recovery and a second round. Test the intended player count where possible. Show a launch path, a short test and the limits of the evidence. |
+| Build, fix or playtest | Complete the requested work. After the [art checks](references/art-production.md), begin a new game with the smallest playable run using approved assets. Check startup, input, feedback, failure, recovery and a second round. Test the intended player count where possible. Show a launch path, a short test and the limits of the evidence. |
 | Recurring skill gap | [Research, compare and retain a check](references/learning.md). When the check becomes a distinct reusable workflow, test it as a skill before relying on it. |
 
 Keep private evidence in the game or the creator's private workspace. Publish only reviewed material when authorized.

@@ -6,6 +6,10 @@ Open a fresh Codex chat and type **`lock in banana`** after [local setup](#local
 
 The goal is to make better calls with fewer corrections. The memory lives in files, examples, tests and reusable skills. This workflow does not retrain model weights or run in the background.
 
+## Before game production
+
+[Prove art quality first, then efficiency](skills/indie-game-workflow/references/art-production.md). Research how a strong example works. Make one small study that holds up at game size. Then learn how to make a different example and revise it within budget while keeping the same quality. Keep the comparisons and the method so the next session can start from evidence. Reuse a proven approach while its assumptions hold.
+
 ## What a pass should produce
 
 Suppose a player taps twice because the first input feels uncertain. Compare the current interaction with an immediate response. Try a fast repeat and a valid second action at the same interval. Watch for both duplicate actions and a confirmation that obscures the next choice. Keep the original if the change makes play harder.
@@ -20,7 +24,7 @@ A good report shows the comparison, recommends a version, names the trade-off an
 | Feedback on a pass | Compare it to the prediction and update the private record within the right scope. |
 | A new pitch | Find a comparable action and a distinct art reference, then explore a complete run together. |
 | Audience and play context known | Recommend a launch channel, compare communication and operating costs, and check commercial break-even where relevant. |
-| Production requested | Build and verify the agreed scope. Show a launch command and evidence from play. |
+| Production requested | Check the art evidence first for a new game or visual approach. Build and verify the agreed scope. Show a launch command and evidence from play. |
 
 ## Share the latest skills locally
 

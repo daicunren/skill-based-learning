@@ -21,6 +21,8 @@ Describe how players enter, learn their roles, take the first action and know it
 
 Record the editable scene, render, frame, camera, color transform, lighting, materials and asset versions. For each review, note what to keep, what to change and the comparison to show next. Record the approved version separately from the production start signal.
 
+Before production, keep the [art quality and efficiency results](art-production.md) here. Link the study and the revised second example. Record the method, measured cost, limits and next test separately from any pending creative decision.
+
 ## Production and handoff
 
 Capture the first playable scope, engine and version, launch command, test steps, observed results and known gaps. End each session with the next useful action. Keep a short review log with the symptom, fix and new check. Share reusable lessons without private project details.
