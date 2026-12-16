@@ -26,6 +26,12 @@ A good report shows the comparison, recommends a version, names the trade-off an
 | Audience and play context known | Recommend a launch channel, compare communication and operating costs, and check commercial break-even where relevant. |
 | Production requested | Check the art evidence first for a new game or visual approach. Build and verify the agreed scope. Show a launch command and evidence from play. |
 
+## Character-led game UI
+
+Give a choice a physical response. [Character-Led Game UI](skills/character-led-game-ui/SKILL.md) shows how to keep targets steady while a character handles the selected object. Try the [standalone Godot mail counter](skills/character-led-game-ui/references/godot.md) to see focus, waiting and confirmation in play.
+
+For use in Codex, link or copy the [whole skill folder](skills/character-led-game-ui) into your skills directory. In a new chat, try `Use $character-led-game-ui to improve one static choice and test rapid input.`
+
 ## Share the latest skills locally
 
 Chats using the same linked installation can [check for changes](skills/indie-game-workflow/references/lockin.md#refresh-without-a-project) independently. Run `python skills/indie-game-workflow/scripts/lockin.py refresh` for a read-only version and `refresh --since VERSION --area godot --query "moving platforms"` to find a technique. See [Blender to Godot checks](skills/indie-game-workflow/references/engine-transfer.md). The existing project handoff stays private.

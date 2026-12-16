@@ -1,0 +1,4 @@
+interface:
+  display_name: "Character-Led Game UI"
+  short_description: "Make game choices tactile with props and reactions"
+  default_prompt: "Use $character-led-game-ui to turn one static choice into a playable, character-driven interaction and test fast input."
